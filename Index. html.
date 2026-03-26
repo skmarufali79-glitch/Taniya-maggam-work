@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand-Loom Designs | Authentic Prints</title>
+    <style>
+        :root { --gold: #b8860b; --dark: #2c3e50; --light: #f9f9f9; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--light); color: var(--dark); }
+        header { background: white; padding: 20px; text-align: center; border-bottom: 3px solid var(--gold); }
+        
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; }
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 250px; object-fit: cover; }
+        
+        .btn { display: inline-block; padding: 10px 20px; margin: 10px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+        .buy-btn { background: #27ae60; color: white; }
+        .call-btn { background: var(--dark); color: white; }
+        
+        .contact-bar { background: #fff; padding: 15px; text-align: center; position: sticky; bottom: 0; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hand-Loom Heritage</h1>
+    <p>Direct from Printer to Your Home</p>
+</header>
+
+<section class="gallery">
+    <div class="card">
+        <img src="your-image-here.jpg" alt="Handloom Design 1">
+        <h3>Premium Floral Design</h3>
+        <p>Price: ₹1,000 (Pay 10% ₹100 to Book)</p>
+        <a href="tel:8790108680" class="btn call-btn">Call Seller</a>
+        <a href="https://wa.me/918790108680?text=I%20want%20to%20buy%20this%20design" class="btn buy-btn">Buy Now (UPI)</a>
+    </div>
+
+    </section>
+
+<div class="contact-bar">
+    <strong>Contact Us:</strong> 
+    <a href="tel:8790108680">8790108680</a> | 
+    <a href="tel:9346097665">9346097665</a>
+</div>
+
+</body>
+</html>
